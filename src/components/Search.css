@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700&display=swap');
+
+.search-page{
+background:#e9edc9;
+min-height:100vh;
+
+padding:140px 6vw;
+
+color:#01472e;
+
+font-family:'Inter',sans-serif;
+
+border-top-left-radius:5rem;
+border-top-right-radius:5rem;
+
+animation:reveal 1.2s cubic-bezier(0.16,1,0.3,1);
+}
+
+
+.search-page h1{
+font-family:'Anton',sans-serif;
+font-size:15vw;
+line-height:.75;
+letter-spacing:-0.05em;
+margin:0;
+}
+
+.search-page p{
+max-width:420px;
+margin-top:30px;
+font-size:18px;
+line-height:1.6;
+}
+
+/* Search box */
+
+.search-box{
+
+margin-top:40px;
+
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+/* Input */
+
+.search-box input{
+
+padding:16px 24px;
+
+border:none;
+
+border-radius:3rem;
+
+background:#fefae0;
+
+font-size:14px;
+
+font-family:'Inter';
+
+box-shadow:0 25px 40px rgba(1,71,46,0.15);
+
+outline:none;
+
+}
+
+/* Button */
+
+.search-box button{
+
+background:#01472e;
+
+color:#fefae0;
+
+border:none;
+
+padding:16px 30px;
+
+font-size:11px;
+
+font-weight:700;
+
+letter-spacing:.3em;
+
+text-transform:uppercase;
+
+border-radius:3rem;
+
+cursor:pointer;
+
+box-shadow:0 25px 40px rgba(1,71,46,0.2);
+
+transition:all .4s cubic-bezier(0.16,1,0.3,1);
+}
+
+.search-box button:hover{
+
+background:#a3b18a;
+
+color:#01472e;
+
+transform:translateY(-3px);
+
+}
+
+/* Grid */
+
+.container{
+
+margin-top:80px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:40px;
+
+}
+
+/* Recipe card */
+
+.recipe-card{
+
+background:#fefae0;
+
+border-radius:2.5rem;
+
+padding:20px;
+
+box-shadow:0 25px 40px rgba(1,71,46,0.2);
+
+transition:all .4s cubic-bezier(0.16,1,0.3,1);
+
+animation:reveal 1.2s cubic-bezier(0.16,1,0.3,1);
+}
+
+/* Hover card */
+
+.recipe-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* Image */
+
+.recipe-card img{
+
+width:100%;
+
+aspect-ratio:4/5;
+
+object-fit:cover;
+
+border-radius:2.5rem;
+
+margin-bottom:15px;
+
+transition:transform .4s ease;
+
+}
+
+/* Image hover */
+
+.recipe-card:hover img{
+
+transform:scale(1.1);
+
+}
+
+/* Title */
+
+.recipe-card h3{
+
+font-family:'Inter';
+
+font-weight:700;
+
+font-size:14px;
+
+letter-spacing:.2em;
+
+text-transform:uppercase;
+
+margin-bottom:10px;
+
+}
+
+/* Ingredients */
+
+.recipe-card h4{
+
+font-size:12px;
+
+letter-spacing:.15em;
+
+text-transform:uppercase;
+
+margin-bottom:10px;
+
+}
+
+.recipe-card ul{
+
+padding-left:18px;
+
+font-size:14px;
+
+line-height:1.6;
+
+}
+
+/* Reveal animation */
+
+@keyframes reveal{
+
+from{
+opacity:0;
+transform:translateY(100px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Floating effect */
+
+.recipe-card{
+
+animation:float 8s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.search-page h1{
+font-size:22vw;
+}
+
+.search-box{
+flex-direction:column;
+}
+
+.search-box input{
+width:100%;
+}
+
+}
